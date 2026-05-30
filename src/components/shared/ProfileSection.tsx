@@ -7,9 +7,9 @@ export function ProfileSection() {
     <section className="flex flex-col items-center gap-8">
       <div className="relative">
         <div
-          className="w-48 h-48 bg-surface-container shadow-[8px_8px_0px_#000]"
+          className="w-48 h-48 bg-surface-container"
           style={{
-            border: "8px solid rgb(3, 247, 255)",
+            border: "4px solid #f82ffa",
             boxShadow: "rgb(0, 0, 0) 0px 0px 0px 8px",
             borderRadius: "50%",
           }}

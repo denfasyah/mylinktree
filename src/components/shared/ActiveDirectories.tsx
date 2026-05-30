@@ -2,9 +2,9 @@ import { ArrowRight } from "lucide-react";
 import { PixelBubblyBtn } from "./PixelBubblyBtn";
 
 const DIRECTORIES = [
-  { id: "01", title: "01_PORTFOLIO", url: "#", bgColor: "bg-[#8b26ce]", textColor: "text-white" },
-  { id: "02", title: "03_STREAM ANIME", url: "https://aniden-nime.vercel.app/", bgColor: "bg-[#f82ffa]", textColor: "text-white" },
-  { id: "03", title: "02_MOVIE LIST", url: "https://den-flix.vercel.app/", bgColor: "bg-[#03f7ff]", textColor: "text-[#170662]" },
+  { id: "01", title: "01_PORTOFOLIO", url: "#", bgColor: "bg-[#8b26ce]", textColor: "text-white" },
+  { id: "02", title: "02_STREAM ANIME", url: "https://aniden-nime.vercel.app/", bgColor: "bg-[#f82ffa]", textColor: "text-white" },
+  { id: "03", title: "03_MOVIE LIST", url: "https://den-flix.vercel.app/", bgColor: "bg-[#03f7ff]", textColor: "text-[#170662]" },
   { id: "04", title: "04_AI LEARNING", url: "https://aiden-frontend-345077426356.us-central1.run.app/", bgColor: "bg-[#8b26ce]", textColor: "text-white" },
 ];
 
