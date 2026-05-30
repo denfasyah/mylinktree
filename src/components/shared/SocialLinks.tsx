@@ -3,7 +3,7 @@ import { PixelBubblyBtn } from "./PixelBubblyBtn";
 
 export function SocialLinks() {
   return (
-    <div className="flex flex-row md:gap-6 gap-4">
+    <div className="flex flex-row md:gap-6 gap-2">
       {/* GitHub */}
       <PixelBubblyBtn
         href="https://github.com/denfasyah"

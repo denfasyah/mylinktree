@@ -26,7 +26,7 @@ export function ProfileSection() {
       </div>
       <div className="text-center">
         <h1
-          className="pixel-header-text text-5xl md:text-7xl mb-5"
+          className="pixel-header-text text-7xl mb-5"
           style={{
             color: "rgb(3, 247, 255)",
             textShadow: "rgb(248, 47, 250) 4px 4px 0px, rgb(0, 0, 0) 8px 8px 0px",

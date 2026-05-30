@@ -171,9 +171,7 @@
     color: #ffffff;
     overflow-x: hidden;
   }
-  html {
-    background-color: #170662;
-  }
+
 }
 
 @layer components {
