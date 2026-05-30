@@ -166,18 +166,14 @@
   * {
     @apply border-border outline-ring/50;
   }
-
-  html, body {
-    background-color: transparent !important;
-  min-height: 100%;
-}
-
   body {
+    background-color: transparent !important;
     color: #ffffff;
     overflow-x: hidden;
-
   }
-
+  html {
+    background-color: #000000;
+  }
 }
 
 @layer components {
