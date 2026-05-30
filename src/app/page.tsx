@@ -5,7 +5,7 @@ import { ActiveDirectories } from "@/components/shared/ActiveDirectories";
 
 export default function Home() {
   return (
-    <div className="text-white min-h-screen relative overflow-x-hidden" style={{ fontFamily: '"JetBrains Mono", monospace' }}>
+    <div className="text-white relative overflow-x-hidden" style={{ fontFamily: '"JetBrains Mono", monospace' }}>
       <BackgroundLayer />
 
       <main className="max-w-[1280px] mx-auto px-margin-mobile md:px-margin-desktop py-16 flex flex-col items-center gap-16 relative z-30">
